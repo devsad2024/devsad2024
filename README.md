@@ -20,6 +20,6 @@ Magshimim National Cyber & Software Program graduate (advanced C++, networking, 
 - **MacroFlow** — AI-powered calorie tracker (Android)
 
 ### 🌐 Languages
-English (Fluent) · Russian (Fluent) · Hebrew (Proficient)
+English (Fluent) · Russian (Fluent) · Hebrew (Fluent)
 
-📫 Open to freelance and contract work — [Upwork](#) · [LinkedIn](#)
+📫 Open to freelance and contract work — [Upwork](#) · [LinkedIn](#https://www.linkedin.com/in/maxim-sadovnikov-781a8236a)
